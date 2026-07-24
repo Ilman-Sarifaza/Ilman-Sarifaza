@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Ilman Sarifaza 👋
 
-<!--
-**Ilman-Sarifaza/Ilman-Sarifaza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Aspiring Data Analyst
+I'm passionate about exploring datasets, discovering insights, and solving business problems through data!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies I'm Learning:
+- **Languages:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, Excel
+- **Visualization:** Tableau / Power BI
+- **Version Control:** Git, GitHub
+
+---
+
+### 📌 What'm I Working On:
+- [ ] Learning advanced SQL queries
+- [ ] Building my first data analytics project
+
+---
+
+📫 **How to reach me:**
+- LinkedIn: www.linkedin.com/in/ilman-sarifaza-63760a277
